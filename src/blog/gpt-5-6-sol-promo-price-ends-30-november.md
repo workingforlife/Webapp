@@ -2,6 +2,7 @@
 title: GPT-5.6 Sol Promo Price Ends 30 November
 description: OpenAI's promotional price for GPT-5.6 Sol ends on 30 November 2026. See what you pay now, what GPT-6.1 Sol costs, and how to plan without a published new rate.
 date: 2026-11-25
+updated: 2026-11-29
 image: /assets/blog/gpt-5-6-sol-promo-price-ends-30-november-hero.jpg
 imageAlt: A promotional price tag with a countdown to 30 November
 tools: deadline-checker, price-changes, model-picker, cost-forecaster, model-prices
@@ -50,7 +51,7 @@ Moving saves $90 a month at these volumes, and $1,080 over a year. If the GPT-5.
 5. **Use caching.** Cached input is a tenth of the input price on both models. See [prompt caching and batch discounts](post:prompt-caching-and-batch-discounts-explained).
 6. **Keep a backup model.** If a price change makes the model uneconomic, you want to switch calmly, not in an emergency. See [how to choose a backup LLM](post:choose-a-backup-llm-for-outages).
 
-Promotions end often. See [why LLM price lists change](post:why-llm-price-list-changes-and-when-to-trust-them) and [how often prices change](post:how-often-do-llm-api-prices-change). Two other changes land on the same date: the [Opus 4.8 fast mode removal](post:opus-4-8-fast-mode-ends-30-november) and the [Gemini 4 price rise](post:gemini-4-price-doubles-on-1-december). The [30 November checklist](post:ai-api-deadlines-30-november-checklist) covers all three.
+Promotions end often. See [why LLM price lists change](post:why-llm-price-list-changes-and-when-to-trust-them) and [how often prices change](post:how-often-do-llm-api-prices-change). Two other changes land on the same date: the [Opus 4.8 fast mode removal](post:opus-4-8-fast-mode-ends-30-november) and the [Gemini 4 price rise](post:gemini-4-price-doubles-on-1-december). The [30 November checklist](post:ai-api-deadlines-30-november-checklist) covers all three. If you are still on gpt-5 or o3, those shut down on 11 December and OpenAI names GPT-6.1 Sol as the replacement: see [what the move costs](post:gpt-5-o3-shut-down-11-december-migration-cost).
 
 ## Frequently asked questions
 

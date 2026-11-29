@@ -2,6 +2,7 @@
 title: 30 November AI Deadlines: A Cost Checklist
 description: Opus 4.8 fast mode, GPT-5.6 Sol's promo price and Gemini 4's introductory price all end around 30 November. One checklist, with what we verified and what we did not.
 date: 2026-11-25
+updated: 2026-11-29
 image: /assets/blog/ai-api-deadlines-30-november-checklist-hero.jpg
 imageAlt: A calendar page for 30 November with several items ticked off
 tools: deadline-checker, price-changes, cost-forecaster, model-picker, model-prices
@@ -49,7 +50,7 @@ Three providers have changes that take effect on or around 30 November 2026. One
 
 ## Why these keep happening
 
-Promotions and fast tiers are launch tools. Providers use them to win usage and then reset. If you want to understand the pattern, read [why LLM price lists change](post:why-llm-price-list-changes-and-when-to-trust-them) and [how often LLM API prices change](post:how-often-do-llm-api-prices-change). For the habit that protects your budget, see [how to track LLM price changes](post:track-llm-price-changes-protect-your-budget).
+Promotions and fast tiers are launch tools. Providers use them to win usage and then reset. If you want to understand the pattern, read [why LLM price lists change](post:why-llm-price-list-changes-and-when-to-trust-them) and [how often LLM API prices change](post:how-often-do-llm-api-prices-change). For the habit that protects your budget, see [how to track LLM price changes](post:track-llm-price-changes-protect-your-budget). A later deadline is 11 December, when OpenAI removes gpt-5, o3 and other models from its API: see [GPT-5 and o3 shut down 11 December](post:gpt-5-o3-shut-down-11-december-migration-cost).
 
 ## Frequently asked questions
 

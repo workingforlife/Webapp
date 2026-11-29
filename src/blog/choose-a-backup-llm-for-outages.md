@@ -2,7 +2,7 @@
 title: How to Choose a Backup LLM for Outages
 description: Five checks for picking a fallback model: a different provider, enough context, similar output, enough rate limit and a bill you can predict.
 date: 2026-11-20
-updated: 2026-11-21
+updated: 2026-11-29
 image: /assets/blog/choose-a-backup-llm-for-outages-hero.jpg
 imageAlt: A checklist beside a main model and a backup model
 tools: failover-cost-estimator, model-picker, model-prices
@@ -39,6 +39,8 @@ Price the outage window on the backup. The estimator shows the extra cost per ou
 3. Raise rate limits on the backup account.
 4. Run the estimator for a 1-hour and a 12-hour outage.
 5. Rehearse the failover and write down who flips the switch.
+
+A retired model is a planned outage. OpenAI removes gpt-5, o3 and other models from its API on 11 December 2026, and calls to them will fail. See [GPT-5 and o3 shut down 11 December](post:gpt-5-o3-shut-down-11-december-migration-cost).
 
 ## Frequently asked questions
 
