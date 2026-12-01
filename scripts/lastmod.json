@@ -1,334 +1,334 @@
 {
  "/about": {
-  "h": "73499890c32faaff2a843582b97e82c84b2549d1",
-  "d": "2026-11-29"
+  "h": "a21559f5c476341ab9b687007c68ee059e2a0721",
+  "d": "2026-12-01"
  },
  "/chat-export": {
-  "h": "92457b98f9c49bf79f511fdbbfd1e2532b8c3345",
-  "d": "2026-11-29"
+  "h": "10f4db0d9be02208c0252aee4ce602abf8f93527",
+  "d": "2026-12-01"
  },
  "/chunker": {
-  "h": "e1ff909453c312428b6fd120cd6441b567378832",
-  "d": "2026-11-29"
+  "h": "88b7782dbcb26be508e2e839e8b279c5f58452e0",
+  "d": "2026-12-01"
  },
  "/cost-forecaster": {
-  "h": "ad94fafbcd46f1b9e58fe2ed48d31bc023ef1f1e",
-  "d": "2026-11-29"
+  "h": "867c311c79dce5fb72a1156c987a29df76e9003d",
+  "d": "2026-12-01"
  },
  "/deadline-checker": {
-  "h": "e887a1b00217fd25adebb8c39ab1bb449746aba0",
-  "d": "2026-11-29"
+  "h": "dbe0fb16f546f2a81c596f84078e172e80902ec8",
+  "d": "2026-12-01"
  },
  "/failover-cost-estimator": {
-  "h": "ecc6b6e06e6019e2bb5ed95baee1b0d54ef00201",
-  "d": "2026-11-29"
+  "h": "9a93d7314ee0fac4049096f383798845cd884026",
+  "d": "2026-12-01"
  },
  "/how-it-works": {
-  "h": "a8272a91e83aae0ce0d4b8083cdf3abd5d024576",
-  "d": "2026-11-29"
+  "h": "307afb94d25002cf05fafa1c66a2f642572c81bc",
+  "d": "2026-12-01"
  },
  "/": {
-  "h": "4559eceffde5d0e28eaf385d91e7ac7bde16d8d9",
-  "d": "2026-11-29"
+  "h": "688a8baf6e2d456728e1796aa812192ff7ff7727",
+  "d": "2026-12-01"
  },
  "/json-repair": {
-  "h": "823dae50cdb779d85e2c8a160925395327260bc3",
-  "d": "2026-11-29"
+  "h": "26b8aa95baac863806e4a06fec01895702d6c470",
+  "d": "2026-12-01"
  },
  "/json-validator": {
-  "h": "efbb5d949416aef8cd8bf49b1bb50e657ec28e55",
-  "d": "2026-11-29"
+  "h": "e5b5f31e73b35a91c22043ffb87c7a349879f438",
+  "d": "2026-12-01"
  },
  "/model-picker": {
-  "h": "bb63683a7fe269da961a17a12c38688e1a9c1eab",
-  "d": "2026-11-29"
+  "h": "025d8fb4cd433f146ba779b0241a9690905efa20",
+  "d": "2026-12-01"
  },
  "/model-prices": {
-  "h": "252a4a148a21dc65c259e85fd37eee4a8d492af2",
-  "d": "2026-11-30"
+  "h": "19fc61424ee21d5453e040ecaf81344253b219e7",
+  "d": "2026-12-01"
  },
  "/pdf-to-text": {
-  "h": "45359a10263e3a4476e67813c22dac55898ecf2d",
-  "d": "2026-11-29"
+  "h": "1a7ba90ec92ed67222a463092ec62aa9f6861008",
+  "d": "2026-12-01"
  },
  "/price-changes": {
-  "h": "cefe62d6e36a245e25008625f699b4556e594476",
-  "d": "2026-11-30"
+  "h": "33feb12993eeda6d14ed954081255f6a4d365541",
+  "d": "2026-12-01"
  },
  "/privacy": {
   "h": "0c74b9f77001f515713b071d14f84e24334d3504",
   "d": "2026-11-30"
  },
  "/prompt-builder": {
-  "h": "0dbc26f1a68a0b929b066f132c9f0764ec936368",
-  "d": "2026-11-29"
+  "h": "a0b785c7f6f64ecc82959ead7be414207c22f3bd",
+  "d": "2026-12-01"
  },
  "/prompt-cost-compare": {
-  "h": "754a207cab6ec73ad1b4afbee7bb031b956a1f31",
-  "d": "2026-11-29"
+  "h": "ba80fca7fe657809a2203abf3484c824cdf1e8ad",
+  "d": "2026-12-01"
  },
  "/prompt-diff": {
-  "h": "2376d5a91a6666d8a994c87aa908b0e490b635ac",
-  "d": "2026-11-29"
+  "h": "d7edd3a92ce78cf18d51a1cdf1e0b408f6031423",
+  "d": "2026-12-01"
  },
  "/prompt-token-optimizer": {
-  "h": "8ce51f6ce67adf2625620db5dc60fc993dff06b0",
-  "d": "2026-11-29"
+  "h": "bfa599dfc0353b25fc5eb07fbe80fd554bd3323a",
+  "d": "2026-12-01"
  },
  "/terms": {
   "h": "d979518db201abb2ce560c57b9bacc3acaefbd1a",
   "d": "2026-11-30"
  },
  "/text-cleaner": {
-  "h": "2a863c0d91cbf7a952678ca20106f015a96aea32",
-  "d": "2026-11-29"
+  "h": "da6ea28bcddfb887f5d8151a881afee4a314c9f5",
+  "d": "2026-12-01"
  },
  "/token-counter": {
-  "h": "31d35e4c08781be81758603e66865f8a7b8bc371",
-  "d": "2026-11-29"
+  "h": "515ba0ac0b43db2bc34396cb9a5478531fb78054",
+  "d": "2026-12-01"
  },
  "/tools": {
-  "h": "08a6f715782c854d20caa1618da562eec4a0c694",
-  "d": "2026-11-29"
+  "h": "a072b9ffd7ea92728e437496fadc7e354508eb34",
+  "d": "2026-12-01"
  },
  "/glossary": {
-  "h": "03a5168b9376dcb60603f459427b280e1f95490b",
-  "d": "2026-11-29"
+  "h": "3d00dc56de55c8bc9bb3d6135893b83e0c476679",
+  "d": "2026-12-01"
  },
  "/blog/": {
-  "h": "1957db7fd0c32204bc1ab531cee608cbbc803987",
-  "d": "2026-11-29"
+  "h": "76c82d163ebfc64f18fbf2c79bb3e460597c4619",
+  "d": "2026-12-01"
  },
  "/blog/gpt-5-o3-shut-down-11-december-migration-cost": {
-  "h": "4fcc795b514ff802a83226d5979fb94d0e4bf73a",
-  "d": "2026-11-29"
+  "h": "34c19c33ae1bca55a246682218e32e5cf2584762",
+  "d": "2026-12-01"
  },
  "/blog/how-to-test-a-prompt-change-before-shipping": {
-  "h": "2830f422447bb6a66ae52da038db83a612307f91",
-  "d": "2026-11-29"
+  "h": "70166f460ff661e8afb36c6cc34ef41a21d7bedf",
+  "d": "2026-12-01"
  },
  "/blog/compare-two-prompts-diff-tokens-and-cost": {
-  "h": "d2ad3bd9a478109cea487c2aaaa27a77ba14be03",
-  "d": "2026-11-29"
+  "h": "7877ddf9f505ea62770575f1343b40201d3bf201",
+  "d": "2026-12-01"
  },
  "/blog/what-few-shot-examples-cost-in-tokens": {
-  "h": "ef46908faf3604b28f12985226bff05098dc0ec7",
-  "d": "2026-11-29"
+  "h": "7ea36000d94818ecc22d2da5fb2c6f6fe8ffd914",
+  "d": "2026-12-01"
  },
  "/blog/how-much-does-a-prompt-cost-on-every-model": {
-  "h": "e0bc0cfea6720e60f5c3370ad0dcbc660abbb336",
-  "d": "2026-11-29"
+  "h": "4433a1d519faab8830f822c4773af8555d00c590",
+  "d": "2026-12-01"
  },
  "/blog/estimate-prompt-cost-before-you-send-it": {
-  "h": "85e9804ae5e2a3f9ca3a46da1eaa9624df2f7142",
-  "d": "2026-11-29"
+  "h": "c58bedd1d2ec467b3379c54e6127e836b3c9f054",
+  "d": "2026-12-01"
  },
  "/blog/opus-4-8-fast-mode-ends-30-november": {
-  "h": "294829ae97d164c76c871be6eaa95b45a1184a42",
-  "d": "2026-11-29"
+  "h": "e7e2ea340f5fb7c8c64df0cb22ff87e978b0f2ff",
+  "d": "2026-12-01"
  },
  "/blog/gpt-5-6-sol-promo-price-ends-30-november": {
-  "h": "c5c203d85ef123148542659be8c178096208dffe",
-  "d": "2026-11-29"
+  "h": "56e12327490f0cd6450429f94e7fc5351f38ff15",
+  "d": "2026-12-01"
  },
  "/blog/ai-api-deadlines-30-november-checklist": {
-  "h": "08c93c4277acd70dae120a8e563cb86e979ea19b",
-  "d": "2026-11-29"
+  "h": "f4cd84f29a929d4c47e2430bb620558aa22a4464",
+  "d": "2026-12-01"
  },
  "/blog/when-not-to-auto-repair-llm-json": {
-  "h": "6f562e889d62091ea13eef2f04c89f00213f4753",
-  "d": "2026-11-29"
+  "h": "456eb38d2e8556e349762997725732cc63c38a48",
+  "d": "2026-12-01"
  },
  "/blog/recover-truncated-json-from-an-llm": {
-  "h": "11eebdb73f71ec57f4d88e1155e1db05d209ce5c",
-  "d": "2026-11-29"
+  "h": "049f7eb51259af99ebd9e0f6d83c6d3cd34d5070",
+  "d": "2026-12-01"
  },
  "/blog/gemini-4-price-doubles-on-1-december": {
-  "h": "fbc1d17ebf76a28752cf75d47ec20eff3cc7db8a",
-  "d": "2026-11-29"
+  "h": "c624ea2dee95db5f7d8cdde79ec12c22da1e36b0",
+  "d": "2026-12-01"
  },
  "/blog/fix-broken-json-from-chatgpt-and-claude": {
-  "h": "a3e4062d4511f1369c47a676c37861faaa958425",
-  "d": "2026-11-29"
+  "h": "c5bb4a3426540947f47c459f17887cb08aed3084",
+  "d": "2026-12-01"
  },
  "/blog/claude-fable-5-2-price-cut-should-you-upgrade": {
-  "h": "0fa562eecfd83e7cf775848ae0e488e2a98d5cea",
-  "d": "2026-11-29"
+  "h": "0d86b8287fb6e30bd36146e44db8d9d0170f8809",
+  "d": "2026-12-01"
  },
  "/blog/why-ai-answers-get-cut-off-max-output-tokens": {
-  "h": "4cf0ff4bd0df048f4976daa8bb92dc18e4e628a0",
-  "d": "2026-11-29"
+  "h": "8e6aa2da2217fb909912682f12905b283a23ca53",
+  "d": "2026-12-01"
  },
  "/blog/shorten-a-prompt-without-losing-quality": {
-  "h": "a93592e125604873e2e15377fb46d736d5e80301",
-  "d": "2026-11-29"
+  "h": "7b409616f038b2a43286b4d11556de174366e025",
+  "d": "2026-12-01"
  },
  "/blog/remove-markdown-and-hidden-characters-from-ai-text": {
-  "h": "91c4a42ad96b4f8ec7580589dc9290c274376d88",
-  "d": "2026-11-29"
+  "h": "9b3b2ffee8b8e6d51164c0959138b232d2cfc527",
+  "d": "2026-12-01"
  },
  "/blog/chunk-size-and-overlap-for-rag": {
-  "h": "e571a98d70fe9ed0ba9a858c139603722d8b6dcb",
-  "d": "2026-11-29"
+  "h": "fb564caff13b396711804e62d6206c85a21ea4d9",
+  "d": "2026-12-01"
  },
  "/blog/why-llm-price-list-changes-and-when-to-trust-them": {
-  "h": "9efff238e7bee0b67982870d3fe77a6112c282b6",
-  "d": "2026-11-29"
+  "h": "ad9eae886dce329bbe7229412711fb457c0f63c2",
+  "d": "2026-12-01"
  },
  "/blog/what-does-an-llm-failover-cost": {
-  "h": "f3bef6f551e86f4a2a0940cb27e332b04aa2ba51",
-  "d": "2026-11-29"
+  "h": "ce9d6cb055b123a511ef4ec26ccb03ec74a67b5e",
+  "d": "2026-12-01"
  },
  "/blog/track-llm-price-changes-protect-your-budget": {
-  "h": "3d56389958f7b2f5437f163260463bd3c46db7b5",
-  "d": "2026-11-29"
+  "h": "eea4b3364a8fe78e5cd7eb802a68778c469a2d7f",
+  "d": "2026-12-01"
  },
  "/blog/real-cost-of-an-llm-outage": {
-  "h": "e4819821726111e9f1923c9aa89a6cbdd7e6043a",
-  "d": "2026-11-29"
+  "h": "fe5e2adabdb41aebff486abde61e6776438ff994",
+  "d": "2026-12-01"
  },
  "/blog/paste-or-upload-which-uses-fewer-tokens": {
-  "h": "351b63b584c6f7d8248804426e8a119d18dd34e3",
-  "d": "2026-11-29"
+  "h": "1dc26905339601ce4bb01d3c9c0db9db0a71965c",
+  "d": "2026-12-01"
  },
  "/blog/llm-outage-history-and-cost": {
-  "h": "520d860ce8cf7925a1b555eaad8ce24969f5f53d",
-  "d": "2026-11-29"
+  "h": "aca5f5aa8b113946b09140eb6c554d9ed75e2f8d",
+  "d": "2026-12-01"
  },
  "/blog/how-to-save-tokens-in-a-prompt-myths-tested": {
-  "h": "b313a3968bdff070ede49533fd5bed25987d4cce",
-  "d": "2026-11-29"
+  "h": "fefedc7e666f803fa3904e9ba1b5b989569ac29d",
+  "d": "2026-12-01"
  },
  "/blog/how-often-do-llm-api-prices-change": {
-  "h": "0144e2352fe5f152cea26994713003af41fc6341",
-  "d": "2026-11-29"
+  "h": "854534e654756aace4c79998e8271a15f9995383",
+  "d": "2026-12-01"
  },
  "/blog/how-many-tokens-by-input-type": {
-  "h": "b3fb3f91d350ec1973aa438355c8257895afb201",
-  "d": "2026-11-29"
+  "h": "1e6a95e7e4a8c48e1f63a6525229c20074ff5cb3",
+  "d": "2026-12-01"
  },
  "/blog/gemini-price-in-india": {
-  "h": "e590774c3bb3a9066f36fe99990be62b6e5a17ba",
-  "d": "2026-11-29"
+  "h": "0fbda883237b1e2501f909c352861faba1c77fa2",
+  "d": "2026-12-01"
  },
  "/blog/claude-projects-one-chat-threads-explained": {
-  "h": "872b3aaabdcccfef6cee4eac9b4e70d1a191a70c",
-  "d": "2026-11-29"
+  "h": "e0e714f7d43a83b0c56ea47ed5ef268b49ba3b8e",
+  "d": "2026-12-01"
  },
  "/blog/choose-a-backup-llm-for-outages": {
-  "h": "fb10f1e609548db9dd9819a83cfe2c45cf078333",
-  "d": "2026-11-29"
+  "h": "9d57a55eee7e54487838b6d206d80e21bb23d1c6",
+  "d": "2026-12-01"
  },
  "/blog/chatgpt-vs-claude-vs-gemini-price-in-india": {
-  "h": "b095f828edd76533d1b8ca10536f4b5b7b74205a",
-  "d": "2026-11-29"
+  "h": "9b1dc115724c071d8c722a5994078eae44ddaaf4",
+  "d": "2026-12-01"
  },
  "/blog/chatgpt-price-in-india": {
-  "h": "b6e4c622af980046ff460e64db59b1d2b3362712",
-  "d": "2026-11-29"
+  "h": "0f0ed227309ef811ff17a48c70bc592a834d1e13",
+  "d": "2026-12-01"
  },
  "/blog/why-token-counts-differ-between-models": {
-  "h": "4f61c21725aad0ed9be57443b44371a0961354d7",
-  "d": "2026-11-29"
+  "h": "f7b4fcd664f32cca6536413609d7575b4e53e6fa",
+  "d": "2026-12-01"
  },
  "/blog/reusable-prompt-templates": {
-  "h": "a807699a758db2e367adafda2a3fdcad7e8bae99",
-  "d": "2026-11-29"
+  "h": "086448ce137da3e2f3ab8576074faffafe193f49",
+  "d": "2026-12-01"
  },
  "/blog/reliable-json-from-llm": {
-  "h": "3e5dd71fffaf6670496b29fa60a818f8a2632b3a",
-  "d": "2026-11-29"
+  "h": "da8193f1d7a0f8adb1242fd2b7979f529612b4af",
+  "d": "2026-12-01"
  },
  "/blog/prompt-caching-and-batch-discounts-explained": {
-  "h": "21095b038a8d449d54f6f17ff42c3bd5903c925c",
-  "d": "2026-11-29"
+  "h": "2d19b2283656fbc016a7febf31f7b76d018ae54c",
+  "d": "2026-12-01"
  },
  "/blog/pdf-to-ai-chatbot-without-wasting-tokens": {
-  "h": "03112a485a0311b6d203e8f9297e1d562a89d703",
-  "d": "2026-11-29"
+  "h": "3dd6188c43877587674eb454e883d51c1f0bd8d0",
+  "d": "2026-12-01"
  },
  "/blog/llm-cost-by-workload-chatbot-rag-classification": {
-  "h": "1108a78123d47e54d02340cb68f9a197e03198a3",
-  "d": "2026-11-29"
+  "h": "b49a58ffa61d1a7b742cde5a255e4cdb0f2e703e",
+  "d": "2026-12-01"
  },
  "/blog/input-vs-output-tokens-why-output-costs-more": {
-  "h": "fa99e75f973228c04e4e9dd192d9143eb5ecb51b",
-  "d": "2026-11-29"
+  "h": "701b206628fcc2bde7baab7d4255786483f6d544",
+  "d": "2026-12-01"
  },
  "/blog/how-many-tokens-do-code-json-and-hindi-use": {
-  "h": "7f913c6e22bdf9ef4dc88a7053449459aeaf5b32",
-  "d": "2026-11-29"
+  "h": "2e6393602a87eb699bd34b08acaf790c2e836d2b",
+  "d": "2026-12-01"
  },
  "/blog/export-chatgpt-claude-chats": {
-  "h": "5db65ce36d2efae3153d271ba0bab46b8801e9ba",
-  "d": "2026-11-29"
+  "h": "e85d3d22716220a1473ae3f81a68d57718bcffe6",
+  "d": "2026-12-01"
  },
  "/blog/choose-an-llm-for-your-budget": {
-  "h": "62063e0e306f5e99d74051b7ff4b42c746b756b4",
-  "d": "2026-11-29"
+  "h": "b949fd943dab8d4103f7b1bef19d70a7da3e8d02",
+  "d": "2026-12-01"
  },
  "/blog/cheapest-llm-vs-best-value-test-before-you-switch": {
-  "h": "0f532bbe3000e47a4421b831714e03658b89bd13",
-  "d": "2026-11-29"
+  "h": "198f8c0e498d0bcfc55a6d2e83894c81411f392f",
+  "d": "2026-12-01"
  },
  "/blog/ai-agent-vs-chatbot-vs-batch-cost": {
-  "h": "f4f09dc58d884d725cae0ea85f378544a89242cf",
-  "d": "2026-11-29"
+  "h": "019dcec35f56fbf33de126d876bb6172edb6397b",
+  "d": "2026-12-01"
  },
  "/blog/nvidia-ceo-exit-ai-api-prices": {
-  "h": "cf3904137fc3ea00c8714e2f724567f091eef3c5",
-  "d": "2026-11-29"
+  "h": "49681be4706a46634b766c4158b706faf420de19",
+  "d": "2026-12-01"
  },
  "/blog/microsoft-outage-llm-app-fallback": {
-  "h": "7cf074acb3856e6bd8200b26d47ee28aba62a7db",
-  "d": "2026-11-29"
+  "h": "48688e088738934eb25fdb3224a9edb13b763ccd",
+  "d": "2026-12-01"
  },
  "/blog/claude-pro-price-india": {
-  "h": "4095c20c34de9cb899f196e63cfc57a96dcf13d9",
-  "d": "2026-11-29"
+  "h": "757352d2eee276326be139c35085d6e1182670aa",
+  "d": "2026-12-01"
  },
  "/blog/how-many-tokens-is-my-text": {
-  "h": "dbdc74d2a36007a07807786d197aaf94b7f76478",
-  "d": "2026-11-29"
+  "h": "f238af432a8b55c5e15ae45305e01635424b9596",
+  "d": "2026-12-01"
  },
  "/blog/estimate-monthly-cost-of-an-llm-chatbot": {
-  "h": "07c93b8738821189fe86efa2387515c3e4380f30",
-  "d": "2026-11-29"
+  "h": "b4c1b1fbdc6b52163d2a75bb25887e93223c0d3a",
+  "d": "2026-12-01"
  },
  "/blog/cut-your-llm-bill": {
-  "h": "f6b5a552d3394dd2796b7fa6ad0e09811d8a9efb",
-  "d": "2026-11-29"
+  "h": "3dd4b394ec962048beb98735c8bf9cb7ffda8e0b",
+  "d": "2026-12-01"
  },
  "/blog/context-windows-explained": {
-  "h": "9b89e66daa88be14594412f3c8edcfe1c303950a",
-  "d": "2026-11-29"
+  "h": "365bd209c4f072fb58a13f23787f2e6a0f2d4ebc",
+  "d": "2026-12-01"
  },
  "/blog/compare-llm-api-prices": {
-  "h": "f82a2f7da7fb026bc7debbeed9ad7781f7efac2c",
-  "d": "2026-11-29"
+  "h": "cc7fa8d12d9a9fdc431620af659bbdb684e47dcd",
+  "d": "2026-12-01"
  },
  "/openai-api-pricing": {
-  "h": "eff168e917b72553c9ccb2a6e76e380e8a96b826",
-  "d": "2026-11-29"
+  "h": "9853236b4a16a8762e05571aa665a380738f3044",
+  "d": "2026-12-01"
  },
  "/claude-api-pricing": {
-  "h": "e54b6728a6003d429ee6c8bb5243f27a8fb81c2c",
-  "d": "2026-11-29"
+  "h": "eb5ce8c8853391fdb8934b0fb61b03e013e9192c",
+  "d": "2026-12-01"
  },
  "/gemini-api-pricing": {
-  "h": "3de86057bd8328dc15855a93b22ff50256bf532e",
-  "d": "2026-11-29"
+  "h": "cb511bdfbc6270e077f03580c57eeca522629429",
+  "d": "2026-12-01"
  },
  "/mistral-api-pricing": {
-  "h": "b0e9baaf08d04254a8b7c85f80e7825e962706e1",
-  "d": "2026-11-29"
+  "h": "13291187efe58ecced99c47cb6658f7926beff82",
+  "d": "2026-12-01"
  },
  "/deepseek-api-pricing": {
-  "h": "402c258b0d019c5901cf90f1c260ac47e33ee50b",
-  "d": "2026-11-29"
+  "h": "6abcc41dd2a5d4fc7795bb0b365d25417ee31270",
+  "d": "2026-12-01"
  },
  "/grok-api-pricing": {
-  "h": "0b448400e4b014e0b1aacfb1e2e23c463cdff196",
-  "d": "2026-11-29"
+  "h": "25a2f0df0d31a3307688f960c8f5ab8c12080a78",
+  "d": "2026-12-01"
  }
 }
