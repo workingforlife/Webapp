@@ -44,20 +44,20 @@
   "d": "2026-12-02"
  },
  "/model-prices": {
-  "h": "07b88915dfd9af7e0e7833e5675af157ff5750e3",
-  "d": "2026-12-02"
+  "h": "1e124b22389059ff06d1cf19410fd0bc598d5c77",
+  "d": "2026-12-03"
  },
  "/pdf-to-text": {
   "h": "1a7ba90ec92ed67222a463092ec62aa9f6861008",
   "d": "2026-12-01"
  },
  "/price-changes": {
-  "h": "cb9d95fb831b8d0d7e8f5f2a7147d365af311e8e",
-  "d": "2026-12-02"
+  "h": "9a61ade7f314411384a197a58915f1d3d0e5363b",
+  "d": "2026-12-03"
  },
  "/privacy": {
-  "h": "bc1eeb698963f63005d1b17dbff2a6e37f8f5e5d",
-  "d": "2026-12-02"
+  "h": "12fcd1d49343a155711edc66a52fc3cdbe7a2ba4",
+  "d": "2026-12-03"
  },
  "/prompt-builder": {
   "h": "a0b785c7f6f64ecc82959ead7be414207c22f3bd",
@@ -76,8 +76,8 @@
   "d": "2026-12-01"
  },
  "/terms": {
-  "h": "58f4bb519e178a4fdca84562f567ecf0f77522f4",
-  "d": "2026-12-02"
+  "h": "f79b31d7919372fd6a6e92a9526c0a0b38324307",
+  "d": "2026-12-03"
  },
  "/text-cleaner": {
   "h": "da6ea28bcddfb887f5d8151a881afee4a314c9f5",
@@ -320,8 +320,8 @@
   "d": "2026-12-02"
  },
  "/mistral-api-pricing": {
-  "h": "57756891e986c6943cd808f490139695a9f8eefd",
-  "d": "2026-12-02"
+  "h": "b14177053d6821ad3c1603ba884994c2ce4a3ce7",
+  "d": "2026-12-03"
  },
  "/deepseek-api-pricing": {
   "h": "6abcc41dd2a5d4fc7795bb0b365d25417ee31270",

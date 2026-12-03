@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "source": "LiteLLM community price list",
- "count": 205,
+ "count": 206,
  "models": [
   {"provider":"Anthropic","name":"claude-fable-5","in":10,"out":50,"ctx":1000,"cr":1},
   {"provider":"Anthropic","name":"claude-fable-5-1","in":10,"out":50,"ctx":1000,"cr":0.25},
@@ -101,6 +101,7 @@
   {"provider":"Mistral","name":"zai-glm-5","in":1.4,"out":4.4,"ctx":1049,"cr":0.14},
   {"provider":"Mistral","name":"zai-glm-5-3","in":1.4,"out":4.4,"ctx":1049,"cr":0.14},
   {"provider":"Mistral","name":"zai-glm-5-3-flash","in":0.15,"out":0.5,"ctx":1049,"cr":0.03},
+  {"provider":"Mistral","name":"zai-glm-5-4","in":1.4,"out":4.4,"ctx":1049,"cr":0.14},
   {"provider":"Mistral","name":"zai-glm-latest","in":1.4,"out":4.4,"ctx":1049,"cr":0.14},
   {"provider":"OpenAI","name":"chat-latest","in":5,"out":30,"ctx":272,"cr":0.5},
   {"provider":"OpenAI","name":"daybreak-blue-latest","in":5,"out":30,"ctx":922,"cr":0.5},
@@ -253,6 +254,7 @@
   {"d":"2026-12-02","p":"Mistral","n":["open-mistral-nemo"],"t":"removed","in":0.3,"out":0.3,"cr":0.03,"ctx":128},
   {"d":"2026-12-02","p":"Mistral","n":["pixtral-large-latest"],"t":"removed","in":2,"out":6,"cr":0.2,"ctx":128},
   {"d":"2026-12-02","p":"Mistral","n":["voxtral-small-2507","voxtral-small-latest"],"t":"price","out":[0.4,0.3]},
-  {"d":"2026-12-02","p":"OpenAI","n":["daybreak-blue-latest","gpt-5.6","gpt-5.6-sol","gpt-daybreak-blue-latest"],"t":"price","in":[4,5],"out":[20,30],"cr":[0.4,0.5]}
+  {"d":"2026-12-02","p":"OpenAI","n":["daybreak-blue-latest","gpt-5.6","gpt-5.6-sol","gpt-daybreak-blue-latest"],"t":"price","in":[4,5],"out":[20,30],"cr":[0.4,0.5]},
+  {"d":"2026-12-03","p":"Mistral","n":["zai-glm-5-4"],"t":"added","in":1.4,"out":4.4,"cr":0.14,"ctx":1049}
  ]
 }
