@@ -2,6 +2,7 @@
 title: ChatGPT vs Claude vs Gemini Price in India
 description: ChatGPT Go, Plus and Pro, Claude Pro and Max, and Google AI Plus, Pro and Ultra in rupees, from our own checks, with app vs website prices and GST.
 date: 2026-11-20
+updated: 2026-12-07
 image: /assets/blog/chatgpt-vs-claude-vs-gemini-price-in-india-hero.jpg
 imageAlt: Monthly rupee prices for ChatGPT Plus, Claude Pro and Google AI Pro, with app and website prices
 tools: model-prices, cost-forecaster
@@ -11,6 +12,8 @@ guide: no
 In India, ChatGPT, Claude and Gemini each sell a main paid plan at about ₹2,000 a month, and the exact price depends on where you subscribe. ChatGPT Plus and Google AI Pro are both ₹1,950 in the places we checked, Claude Pro is ₹1,999 in the Android app and ₹2,399 on the website, and ChatGPT and Google also sell a ₹399 entry plan. This guide puts the rupee prices side by side and shows what we could not confirm.
 
 > **How we checked.** We read the ChatGPT and Google prices on 20 November 2026, on the websites and on a phone, and the Claude prices on 12 November 2026 (see [Claude Pro price in India](post:claude-pro-price-india)). Screenshots are below. Plans and offers change often, so check your own screen before you pay.
+
+Several of these plans have free offers in India that end soon. See [what you pay next](/blog/free-ai-offers-india-ending-what-you-pay-next) and track the dates in the [Subscription Renewal Planner](tool:subscription-renewal-planner).
 
 [[toc]]
 

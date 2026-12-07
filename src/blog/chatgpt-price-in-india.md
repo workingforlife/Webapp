@@ -2,6 +2,7 @@
 title: ChatGPT Price in India: Go, Plus and Pro
 description: ChatGPT Go is ₹399, Plus is ₹1,950 in the app and ₹1,999 on the web, and Pro starts at ₹10,699 in India. See every tier, GST and what we could not confirm.
 date: 2026-11-20
+updated: 2026-12-07
 image: /assets/blog/chatgpt-price-in-india-hero.jpg
 imageAlt: ChatGPT prices in India: Go 399 rupees, Plus 1,950 to 1,999 rupees, Pro from 10,699 rupees a month
 tools: model-prices, cost-forecaster
@@ -11,6 +12,8 @@ guide: no
 ChatGPT Plus costs ₹1,950 a month in the Android app and ₹1,999 on the website in India, a gap of ₹49. Go is ₹399 on both, and Pro starts at ₹10,699 a month with higher tiers at ₹19,900 and ₹52,900. This guide lists every price we saw, what each plan adds, and what we could not confirm.
 
 > **How we checked.** We read these prices on 20 November 2026, on the ChatGPT website and in the Android app, and show screenshots below. Plans and prices change, so check your own screen before you pay.
+
+Free year of ChatGPT Go ending? See [what you pay when free AI offers in India end](/blog/free-ai-offers-india-ending-what-you-pay-next) and the renewal date in our [Subscription Renewal Planner](tool:subscription-renewal-planner).
 
 [[toc]]
 

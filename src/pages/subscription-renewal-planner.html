@@ -1,0 +1,82 @@
+<!--slug:subscription-renewal-planner-->
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>{{TITLE}}</title><meta name="description" content="{{DESC}}"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">{{SHARED_CSS}}{{TOOL_CSS}}<style>
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 10px}.chips .c{font:inherit;cursor:pointer;border:1px solid var(--bd);background:var(--bg);color:var(--ac2);border-radius:999px;padding:6px 12px;margin:0}
+.pl{border:1px solid var(--bd);border-radius:12px;padding:14px;margin:10px 0;background:var(--bg)}
+.pl .g{margin-top:6px}.pl .nt{font-size:13px;color:var(--mu);margin:8px 0 0}.pl .rm{float:right;margin:0}
+.tg{display:inline-block;border:1px solid var(--bd);border-radius:999px;padding:0 9px;font-size:12px;font-weight:600;white-space:nowrap;margin-right:6px}
+.tg.v{color:var(--ok);border-color:var(--ok)}.tg.u{color:#f59e0b;border-color:#f59e0b}.tg.x{color:var(--er);border-color:var(--er)}.tg.m{color:var(--mu)}
+.rs{border:1px solid var(--bd);border-radius:12px;padding:14px;margin:10px 0;background:var(--bg)}.rs h3{font-size:17px;margin:0 0 4px;overflow-wrap:anywhere}.rs p{margin:6px 0}.rs .when{color:var(--tx2);font-size:14px}
+.sm{display:flex;flex-wrap:wrap;gap:12px 20px;margin:0 0 10px}.sm div{min-width:130px}.sm b{display:block;font-size:22px}
+</style></head><body>
+{{HEADER}}
+<main><h1>AI Subscription Renewal Planner for India</h1><p class="lead">Add your AI plans and the date each free period started. See when each one starts charging you, what it costs in rupees, and download calendar reminders so you can cancel or keep on purpose. Nothing leaves your browser.</p>
+<div class="card"><div class="chips" aria-label="Add a plan"><button class="c" data-p="go">+ ChatGPT Go (India free year)</button><button class="c" data-p="jio">+ Google AI Pro via Jio</button><button class="c" data-p="pplx">+ Perplexity Pro via Airtel</button><button class="c" data-p="custom">+ Another plan</button><button class="c" data-p="ex">Fill an example</button></div>
+<div id="pls"></div>
+<div class="g" style="margin-top:10px"><div><label for="rd">Remind me this many days before</label><input id="rd" type="number" min="1" max="30" step="1" value="3" inputmode="numeric"></div><div style="align-self:end"><button type="button" class="b" id="ics">Download calendar reminders (.ics)</button> <button type="button" class="b s" id="clr">Clear all</button></div></div>
+<p class="note" id="vf" style="margin:8px 0 0">Plan notes reviewed 7 December 2026. Prices are list prices and your own bill can differ. Check the billing screen of the app or store where you subscribed.</p></div>
+<div class="card" id="rp" role="region" aria-live="polite" aria-label="Your renewal dates"></div>
+<div class="about"><h2>What It Is For</h2><p>Free AI offers in India ask for a card or UPI, then renew at the normal price when the free period ends. People forget the date, and the first charge arrives with no warning. This planner turns each free period into a renewal date, a number of days left, and a rupee cost for the next 12 months, so you can decide before the date, not after.</p>
+<h2>How to Read the Results</h2><ul><li><b>Free until</b> is the start date plus the free months you entered. The date counts as the renewal date.</li><li><b>Next 12 months</b> adds the rupees you would pay over the next year if you keep the plan, counting the free days still left.</li><li><b>Checked on the provider page</b> means we read that price or term on the provider's own page. <b>Reported, not checked</b> means it comes from news coverage only.</li></ul>
+<h2>What It Does Not Do</h2><ul><li>It does not connect to your accounts or bank. It cannot see your real renewal date, so enter the date shown in your subscription.</li><li>It does not cancel anything. Cancel through the app or store where you subscribed, at least 24 hours before the renewal date for ChatGPT.</li><li>Some providers bill in US dollars. The rupee figure for those is an approximation.</li></ul>
+<h2>Where To Go Next</h2><p>For the prices behind the presets, read <a href="/blog/free-ai-offers-india-ending-what-you-pay-next">Free AI offers in India are ending</a>, <a href="/blog/chatgpt-price-in-india">ChatGPT price in India</a> and <a href="/blog/gemini-price-in-india">Gemini price in India</a>. If you mostly use an assistant through the API, estimate that cost in the <a href="{{HREF:cost-forecaster}}">Cost Forecaster</a> and look up exact rates in <a href="{{HREF:model-prices}}">Model Prices</a>.</p>
+<h2>Questions</h2>
+<details class="q"><summary>Is my data uploaded?</summary><p>No. The page runs in your browser and makes no network calls. Your plans are saved only in this browser's local storage so they are still here next time. Use Clear all to remove them.</p></details>
+<details class="q"><summary>Where do the preset prices come from?</summary><p>Each preset shows its source and the date we checked it. ChatGPT Go's price and renewal terms come from OpenAI's Help Center. Google AI Pro's ₹1,950 is the list price we saw in India. Perplexity's figure is the value Perplexity itself gives for the Airtel offer. Change any number to match your own bill.</p></details>
+<details class="q"><summary>What if I do not know when my free period started?</summary><p>Open your subscription or billing screen. It shows the trial end or next billing date. If you enter that date as the start and set the free months to 0, the planner treats it as the next monthly payment.</p></details>
+<details class="q"><summary>Does cancelling early lose the free time?</summary><p>For ChatGPT Go, OpenAI says access to a free promotion may end immediately when you cancel. To keep the full free year, cancel close to the end, but at least 24 hours before the renewal date. Check the terms of your own offer.</p></details></div>
+{{RELATED}}
+{{FOOTER}}
+<script>
+const $=s=>document.getElementById(s);
+const KEY='aub-renewals';
+const P={
+go:{name:'ChatGPT Go (India free year)',months:12,price:399,ok:true,src:'https://help.openai.com/en/articles/20001631-chatgpt-go-india-trial-renewals-and-continuation-offers',srcL:'OpenAI Help Center',note:'₹399 a month after the free year, and it renews automatically unless you cancel. Cancel at least 24 hours before the renewal date. OpenAI says access to a free promotion may end immediately when you cancel. Read 7 December 2026.'},
+jio:{name:'Google AI Pro via Jio (18 months)',months:18,price:1950,ok:false,src:'/blog/gemini-price-in-india',srcL:'our Gemini price check',note:'₹1,950 a month is Google AI Pro\'s list price in India (we saw it on 20 November 2026). Jio values the 18 months at ₹35,100. Reported: the offer lasts only while you stay on a Jio unlimited 5G plan of ₹349 or more. We found no source that says what Google charges after the offer, so confirm in your Google One settings.'},
+pplx:{name:'Perplexity Pro via Airtel (12 months)',months:12,price:1417,ok:true,src:'https://www.perplexity.ai/help-center/en/articles/11842322-perplexity-pro-airtel-promo',srcL:'Perplexity Help Center',note:'Perplexity values the Airtel year at ₹17,000 ($200), about ₹1,417 a month. Perplexity says users in India can pay only in US dollars, so your rupee charge will differ. The Airtel sign-up window closed on 16 January 2026.'},
+custom:{name:'My plan',months:0,price:0,ok:null,src:'',srcL:'',note:'Enter the price from your billing screen. Free months 0 means a normal monthly plan, and the date is the day it was first charged.'}};
+const EX=[['go','2025-11-20'],['jio','2025-11-15'],['pplx','2025-08-10']];
+let S=[];let uid=1;
+try{const r=JSON.parse(localStorage.getItem(KEY)||'[]');if(Array.isArray(r))S=r.filter(x=>x&&typeof x.name==='string').slice(0,30)}catch(e){}
+S.forEach(x=>{x.id=uid++});
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const inr=n=>'₹'+Math.round(n).toLocaleString('en-IN');
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S.map(({id,...r})=>r)))}catch(e){}};
+const mid=d=>new Date(d.getFullYear(),d.getMonth(),d.getDate());
+const parse=s=>{const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(s||'');return m?new Date(+m[1],+m[2]-1,+m[3]):null};
+const addM=(d,n)=>{const t=new Date(d.getFullYear(),d.getMonth()+n,1);const last=new Date(t.getFullYear(),t.getMonth()+1,0).getDate();return new Date(t.getFullYear(),t.getMonth(),Math.min(d.getDate(),last))};
+const fd=d=>d.toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'});
+const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+function calc(p){const st=parse(p.start);if(!st)return null;const T=mid(new Date());const price=Math.max(0,+p.price||0),fm=Math.max(0,Math.floor(+p.months||0));
+let ren,free=false;
+if(fm>0){ren=addM(st,fm);free=ren>T}else{let k=0;ren=st;while(ren<T&&k<720){k++;ren=addM(st,k)}}
+const dl=Math.round((ren-T)/864e5);
+let y12;if(fm>0){const fdays=free?dl:0;y12=price*Math.max(0,365-fdays)/30.4375}else y12=price*12;
+return{ren,dl,free,price,fm,y12}}
+function add(k,start){const b=P[k];S.push({id:uid++,key:k,name:b.name,start:start||'',months:b.months,price:b.price,ok:b.ok,src:b.src,srcL:b.srcL,note:b.note});save();draw();run()}
+function draw(){const el=$('pls');if(!S.length){el.innerHTML='<p class="note" style="margin:0">Add a plan above, or fill an example. Enter the date your free period started.</p>';return}
+el.innerHTML=S.map(p=>'<div class="pl" data-id="'+p.id+'"><button type="button" class="b s rm" data-rm="'+p.id+'" aria-label="Remove '+esc(p.name)+'">Remove</button><label>Plan name<input data-f="name" type="text" maxlength="60" value="'+esc(p.name)+'"></label>'
++'<div class="g"><div><label>Free period started on<input data-f="start" type="date" value="'+esc(p.start)+'"></label></div><div><label>Free months<input data-f="months" type="number" min="0" max="36" step="1" value="'+esc(p.months)+'" inputmode="numeric"></label></div><div><label>Price a month (₹)<input data-f="price" type="number" min="0" step="any" value="'+esc(p.price)+'" inputmode="decimal"></label></div></div>'
++(p.note?'<p class="nt">'+(p.ok===true?'<span class="tg v">Checked on the provider page</span>':p.ok===false?'<span class="tg u">Reported, not checked</span>':'')+esc(p.note)+(p.src?' <a href="'+esc(p.src)+'" rel="noopener" target="_blank">'+esc(p.srcL)+'</a>':'')+'</p>':'')+'</div>').join('')}
+function run(){const rp=$('rp');const rows=S.map(p=>({p,c:calc(p)}));
+if(!S.length){rp.innerHTML='<p class="note" style="margin:0">Your renewal dates will appear here.</p>';return}
+const ok=rows.filter(r=>r.c).sort((a,b)=>a.c.ren-b.c.ren);const miss=rows.filter(r=>!r.c);
+const next=ok.find(r=>r.c.dl>=0);const tot12=ok.reduce((s,r)=>s+r.c.y12,0),mon=ok.reduce((s,r)=>s+r.c.price,0);
+let h='<div class="sm"><div><b>'+(next?(next.c.dl===0?'Today':next.c.dl+' day'+(next.c.dl===1?'':'s')):'None')+'</b>to the next renewal'+(next?' ('+esc(next.p.name)+')':'')+'</div><div><b>'+inr(mon)+'</b>a month once all are charging</div><div><b>'+inr(tot12)+'</b>over the next 12 months if you keep all</div></div>';
+h+=ok.map(({p,c})=>{const state=c.fm>0?(c.free?'Free until <b>'+fd(c.ren)+'</b> ('+c.dl+' day'+(c.dl===1?'':'s')+' left)':'Free period ended on <b>'+fd(c.ren)+'</b>. It is now charging '+inr(c.price)+' a month if you did not cancel.'):'Next payment <b>'+fd(c.ren)+'</b> ('+(c.dl===0?'today':c.dl+' day'+(c.dl===1?'':'s'))+')';
+const tag=c.fm>0?(c.free?(c.dl<=14?'<span class="tg x">Under 2 weeks</span>':'<span class="tg m">Free</span>'):'<span class="tg x">Charging</span>'):'<span class="tg m">Paid plan</span>';
+return '<div class="rs"><h3>'+esc(p.name)+'</h3><p>'+tag+'</p><p class="when">'+state+'</p><p>After that: <b>'+inr(c.price)+' a month</b>, about <b>'+inr(c.price*12)+' a year</b>. Over the next 12 months you would pay about <b>'+inr(c.y12)+'</b>.</p></div>'}).join('');
+if(miss.length)h+='<p class="note" style="margin:8px 0 0">Enter a start date for: '+miss.map(r=>esc(r.p.name)).join(', ')+'.</p>';
+rp.innerHTML=h}
+function ics(){const n=Math.min(30,Math.max(1,Math.floor(+$('rd').value)||3));const T=mid(new Date());const ev=[];
+for(const p of S){const c=calc(p);if(!c||c.dl<0)continue;const d=new Date(c.ren.getFullYear(),c.ren.getMonth(),c.ren.getDate()-n);const day=d<T?T:d;const e=new Date(day.getFullYear(),day.getMonth(),day.getDate()+1);
+const f=x=>iso(x).replace(/-/g,'');const t=s=>String(s).replace(/\\/g,'\\\\').replace(/;/g,'\\;').replace(/,/g,'\\,').replace(/\r?\n/g,'\\n');
+ev.push(['BEGIN:VEVENT','UID:aub-'+p.id+'-'+f(c.ren)+'@aiutilitybelt.dev','DTSTAMP:'+f(T)+'T000000Z','DTSTART;VALUE=DATE:'+f(day),'DTEND;VALUE=DATE:'+f(e),'SUMMARY:'+t('Cancel or keep: '+p.name+' charges on '+fd(c.ren)),'DESCRIPTION:'+t('Renews on '+fd(c.ren)+' at about '+inr(c.price)+' a month. Cancel through the app or store where you subscribed, at least 24 hours before the renewal date.'),'END:VEVENT'].join('\r\n'))}
+if(!ev.length){alert('Nothing to remind: add a plan with a start date that has not renewed yet.');return}
+const txt='BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//AI Utility Belt//Renewal Planner//EN\r\n'+ev.join('\r\n')+'\r\nEND:VCALENDAR\r\n';
+const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([txt],{type:'text/calendar'}));a.download='ai-renewal-reminders.ics';document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},500)}
+document.querySelectorAll('.chips .c').forEach(b=>b.onclick=()=>{const k=b.dataset.p;if(k==='ex'){S=[];EX.forEach(([x,d])=>{const b2=P[x];S.push({id:uid++,key:x,name:b2.name,start:d,months:b2.months,price:b2.price,ok:b2.ok,src:b2.src,srcL:b2.srcL,note:b2.note})});save();draw();run()}else add(k,'')});
+$('pls').addEventListener('input',e=>{const t=e.target,w=t.closest('.pl');if(!w||!t.dataset.f)return;const p=S.find(x=>x.id==w.dataset.id);if(!p)return;p[t.dataset.f]=t.type==='number'?t.value:t.value;save();run()});
+$('pls').addEventListener('click',e=>{const id=e.target.dataset&&e.target.dataset.rm;if(!id)return;S=S.filter(x=>x.id!=id);save();draw();run()});
+$('clr').onclick=()=>{S=[];save();draw();run()};$('ics').onclick=ics;$('rd').oninput=()=>{};
+draw();run();
+</script></body></html>

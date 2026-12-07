@@ -2,6 +2,7 @@
 title: Gemini Price in India: AI Plus, Pro, Ultra
 description: Google AI Plus is ₹399, AI Pro ₹1,950 and AI Ultra from ₹6,500 a month in India, with the intro offers we saw, storage, GST and what we could not confirm.
 date: 2026-11-20
+updated: 2026-12-07
 image: /assets/blog/gemini-price-in-india-hero.jpg
 imageAlt: Google AI plans in India: Plus 399 rupees, Pro 1,950 rupees, Ultra from 6,500 rupees a month
 tools: model-prices, cost-forecaster
@@ -11,6 +12,8 @@ guide: no
 Gemini's paid plans in India are Google AI Plus at ₹399 a month, Google AI Pro at ₹1,950 and Google AI Ultra from ₹6,500. When we checked, Google was also showing intro offers of ₹100 a month for Plus and ₹489 a month for Pro, each for the first 3 months, and annual billing at ₹19,500 a year for Pro. This guide lists what we saw, what each plan includes, and what we could not confirm.
 
 > **How we checked.** We read these prices on 20 November 2026 on the Google One upgrade page, on a desktop and on a phone. Screenshots are below. Plans and offers change, so check your own screen before you pay.
+
+On a free Google AI Pro offer from Jio? Read [what free AI offers in India cost when they end](/blog/free-ai-offers-india-ending-what-you-pay-next).
 
 [[toc]]
 

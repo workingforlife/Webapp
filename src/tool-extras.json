@@ -197,5 +197,16 @@
    "model-picker",
    "Shortlist a replacement model"
   ]
+ },
+ "subscription-renewal-planner": {
+  "steps": [
+   "Add your plans and enter the date each free period started, or fill the example.",
+   "Read the renewal date, the days left and the rupee cost for the next 12 months.",
+   "Download calendar reminders, then cancel or keep each plan on purpose."
+  ],
+  "next": [
+   "cost-forecaster",
+   "Forecast your API bill"
+  ]
  }
 }

@@ -171,6 +171,15 @@
    "title": "JSON Repair and Formatter for AI Output",
    "tag": "Fix broken JSON from models",
    "when": "A model's JSON will not parse: it has trailing commas, code fences or single quotes, or was cut off."
+  },
+  {
+   "slug": "subscription-renewal-planner",
+   "name": "Subscription Renewal Planner",
+   "group": 0,
+   "desc": "Add your AI plans and free-period start dates. See when each starts charging in rupees and save calendar reminders.",
+   "title": "AI Subscription Renewal Planner (India)",
+   "tag": "When free AI plans start charging",
+   "when": "You took a free AI plan in India and want to know the renewal date and what you will pay."
   }
  ],
  "providers": [
