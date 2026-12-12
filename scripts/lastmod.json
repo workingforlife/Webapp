@@ -40,24 +40,24 @@
   "d": "2026-12-07"
  },
  "/model-picker": {
-  "h": "aadb226e35dfc00c2d3a27cad09fc5a1d02adf75",
-  "d": "2026-12-07"
+  "h": "3d2e463aefa87a7b84faf5b261188869fcc311d1",
+  "d": "2026-12-12"
  },
  "/model-prices": {
-  "h": "614a8b2a5f66d0a61b1169558ac156c6ff98add9",
-  "d": "2026-12-11"
+  "h": "f5bbc1bf86f36914704f13b47788fa1338fcaf95",
+  "d": "2026-12-12"
  },
  "/pdf-to-text": {
   "h": "307b886e2dd4d0a3844ca6f6c0d1945cfdc3e84c",
   "d": "2026-12-07"
  },
  "/price-changes": {
-  "h": "2f3dc198c566f173d564d08940a6711900c12503",
-  "d": "2026-12-11"
+  "h": "fb6849b5719070fdbdd852539b051065fe81789f",
+  "d": "2026-12-12"
  },
  "/privacy": {
-  "h": "25771307b98fc3d5e11266d9e3b839b9c559f362",
-  "d": "2026-12-11"
+  "h": "3d2ecdc1b95f99518600f30a12fcaaa75362d000",
+  "d": "2026-12-12"
  },
  "/prompt-builder": {
   "h": "f389d211b8aeaa7d171f14936e5bc1241ac53077",
@@ -80,8 +80,8 @@
   "d": "2026-12-07"
  },
  "/terms": {
-  "h": "f60a7520e087d033767cd8825b4fe8fa18d2d6ce",
-  "d": "2026-12-11"
+  "h": "ae559322ef32a7fed291a0bbeaa3480556f22410",
+  "d": "2026-12-12"
  },
  "/text-cleaner": {
   "h": "076b3e48a605215301bdf0f8577bc2e04493db6a",
@@ -232,8 +232,8 @@
   "d": "2026-12-07"
  },
  "/blog/chatgpt-price-in-india": {
-  "h": "c2e49a4e043fd69a5f09274d0f32619c896bff35",
-  "d": "2026-12-07"
+  "h": "8e382aac5f18dd1d46580c078e59f543926a6819",
+  "d": "2026-12-12"
  },
  "/blog/why-token-counts-differ-between-models": {
   "h": "dd9fe01c6fc9d79e0c2ff3351d9116b4e2fabe12",
@@ -260,8 +260,8 @@
   "d": "2026-12-07"
  },
  "/blog/input-vs-output-tokens-why-output-costs-more": {
-  "h": "c18bdfc0354d17f57037cf9704901daffdc81e16",
-  "d": "2026-12-07"
+  "h": "731e6d24dc7eb87ce19b77bbfa321aeef103be1e",
+  "d": "2026-12-12"
  },
  "/blog/how-many-tokens-do-code-json-and-hindi-use": {
   "h": "79a75252850135f8547d9a56028ab8652879697f",
@@ -280,16 +280,16 @@
   "d": "2026-12-07"
  },
  "/blog/ai-agent-vs-chatbot-vs-batch-cost": {
-  "h": "6d207a128bfc4289a524a27f220cba57b4907d8e",
-  "d": "2026-12-07"
+  "h": "d0b95f3ffdfbb0a7d7e0a1fb0e6ab328f5d35fd5",
+  "d": "2026-12-12"
  },
  "/blog/nvidia-ceo-exit-ai-api-prices": {
-  "h": "03eb8bdbbe2c5a344ac9058bc1ae844322539fa4",
-  "d": "2026-12-07"
+  "h": "350ae0f1fc5884f5b1f9c08837f88b6b6b5df1a2",
+  "d": "2026-12-12"
  },
  "/blog/microsoft-outage-llm-app-fallback": {
-  "h": "7f0b50bf5ac96f3b5bfda18277400accfa4fcacf",
-  "d": "2026-12-07"
+  "h": "551a4143bb12557b45fb0112701f7eca547b52a2",
+  "d": "2026-12-12"
  },
  "/blog/claude-pro-price-india": {
   "h": "c646bb3baae7749fd6b124ece4800fe7537e16a5",
@@ -316,8 +316,8 @@
   "d": "2026-12-07"
  },
  "/openai-api-pricing": {
-  "h": "0d8bfa1adf8569549d3b170111447670c77d3f4b",
-  "d": "2026-12-07"
+  "h": "a8790f3225a2dce6a0c5681aa021bbc3edfd8ced",
+  "d": "2026-12-12"
  },
  "/claude-api-pricing": {
   "h": "a1f596791ebe92031d1e37a9875fb4929c9be825",

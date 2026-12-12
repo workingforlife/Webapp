@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "source": "LiteLLM community price list",
- "count": 203,
+ "count": 198,
  "models": [
   {"provider":"Anthropic","name":"claude-fable-5","in":10,"out":50,"ctx":1000,"cr":1},
   {"provider":"Anthropic","name":"claude-fable-5-1","in":10,"out":50,"ctx":1000,"cr":0.25},
@@ -111,10 +111,6 @@
   {"provider":"OpenAI","name":"gpt-4o-mini-audio-preview-2024-12-17","in":0.15,"out":0.6,"ctx":128},
   {"provider":"OpenAI","name":"gpt-4o-mini-search-preview","in":0.15,"out":0.6,"ctx":128,"cr":0.075},
   {"provider":"OpenAI","name":"gpt-4o-search-preview","in":2.5,"out":10,"ctx":128,"cr":1.25},
-  {"provider":"OpenAI","name":"gpt-5","in":1.25,"out":10,"ctx":272,"cr":0.125},
-  {"provider":"OpenAI","name":"gpt-5-mini","in":0.25,"out":2,"ctx":272,"cr":0.025},
-  {"provider":"OpenAI","name":"gpt-5-nano","in":0.05,"out":0.4,"ctx":272,"cr":0.005},
-  {"provider":"OpenAI","name":"gpt-5-pro","in":15,"out":120,"ctx":400},
   {"provider":"OpenAI","name":"gpt-5-search-api","in":1.25,"out":10,"ctx":272,"cr":0.125},
   {"provider":"OpenAI","name":"gpt-5.1","in":1.25,"out":10,"ctx":272,"cr":0.125},
   {"provider":"OpenAI","name":"gpt-5.2","in":1.75,"out":14,"ctx":272,"cr":0.175},
@@ -146,13 +142,12 @@
   {"provider":"OpenAI","name":"gpt-6.2-astra-law","in":8,"out":40,"ctx":922,"cr":0.4},
   {"provider":"OpenAI","name":"gpt-6.2-sol","in":2,"out":10,"ctx":922,"cr":0.1},
   {"provider":"OpenAI","name":"gpt-6.2-sol-healthcare","in":2,"out":10,"ctx":922,"cr":0.1},
+  {"provider":"OpenAI","name":"gpt-6.3-astra","in":8,"out":40,"ctx":922,"cr":0.4},
   {"provider":"OpenAI","name":"gpt-audio","in":2.5,"out":10,"ctx":128},
   {"provider":"OpenAI","name":"gpt-audio-1.5","in":2.5,"out":10,"ctx":128},
   {"provider":"OpenAI","name":"gpt-audio-mini","in":0.6,"out":2.4,"ctx":128},
   {"provider":"OpenAI","name":"gpt-daybreak-blue-latest","in":5,"out":30,"ctx":922,"cr":0.5},
   {"provider":"OpenAI","name":"gpt-daybreak-red-latest","in":12.5,"out":75,"ctx":272,"cr":1.25},
-  {"provider":"OpenAI","name":"o3","in":2,"out":8,"ctx":200,"cr":0.5},
-  {"provider":"OpenAI","name":"o3-pro","in":20,"out":80,"ctx":200},
   {"provider":"Perplexity","name":"codellama-34b-instruct","in":0.35,"out":1.4,"ctx":16},
   {"provider":"Perplexity","name":"codellama-70b-instruct","in":0.7,"out":2.8,"ctx":16},
   {"provider":"Perplexity","name":"llama-2-70b-chat","in":0.7,"out":2.8,"ctx":4},
@@ -254,6 +249,13 @@
   {"d":"2026-12-02","p":"OpenAI","n":["daybreak-blue-latest","gpt-5.6","gpt-5.6-sol","gpt-daybreak-blue-latest"],"t":"price","in":[4,5],"out":[20,30],"cr":[0.4,0.5]},
   {"d":"2026-12-03","p":"Mistral","n":["zai-glm-5-4"],"t":"added","in":1.4,"out":4.4,"cr":0.14,"ctx":1049},
   {"d":"2026-12-04","p":"Google","n":["gemini-omni-1.1-flash"],"t":"removed","in":1.5,"out":9,"ctx":131},
-  {"d":"2026-12-09","p":"DeepSeek","n":["deepseek-v4-flash","deepseek-v4-flash-vision-exp"],"t":"removed","in":0.3,"out":1.2,"cr":0.006,"ctx":1000}
+  {"d":"2026-12-09","p":"DeepSeek","n":["deepseek-v4-flash","deepseek-v4-flash-vision-exp"],"t":"removed","in":0.3,"out":1.2,"cr":0.006,"ctx":1000},
+  {"d":"2026-12-12","p":"OpenAI","n":["gpt-5"],"t":"removed","in":1.25,"out":10,"cr":0.125,"ctx":272},
+  {"d":"2026-12-12","p":"OpenAI","n":["gpt-5-mini"],"t":"removed","in":0.25,"out":2,"cr":0.025,"ctx":272},
+  {"d":"2026-12-12","p":"OpenAI","n":["gpt-5-nano"],"t":"removed","in":0.05,"out":0.4,"cr":0.005,"ctx":272},
+  {"d":"2026-12-12","p":"OpenAI","n":["gpt-5-pro"],"t":"removed","in":15,"out":120,"ctx":400},
+  {"d":"2026-12-12","p":"OpenAI","n":["gpt-6.3-astra"],"t":"added","in":8,"out":40,"cr":0.4,"ctx":922},
+  {"d":"2026-12-12","p":"OpenAI","n":["o3"],"t":"removed","in":2,"out":8,"cr":0.5,"ctx":200},
+  {"d":"2026-12-12","p":"OpenAI","n":["o3-pro"],"t":"removed","in":20,"out":80,"ctx":200}
  ]
 }
