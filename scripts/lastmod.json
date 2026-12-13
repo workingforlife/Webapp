@@ -44,20 +44,20 @@
   "d": "2026-12-12"
  },
  "/model-prices": {
-  "h": "f5bbc1bf86f36914704f13b47788fa1338fcaf95",
-  "d": "2026-12-12"
+  "h": "3f0a43a91879a90e173ae553cb304a4590e8fb07",
+  "d": "2026-12-13"
  },
  "/pdf-to-text": {
   "h": "307b886e2dd4d0a3844ca6f6c0d1945cfdc3e84c",
   "d": "2026-12-07"
  },
  "/price-changes": {
-  "h": "fb6849b5719070fdbdd852539b051065fe81789f",
-  "d": "2026-12-12"
+  "h": "a251f44e32ab3d3b716e6813c2f9f81c52b9687d",
+  "d": "2026-12-13"
  },
  "/privacy": {
-  "h": "3d2ecdc1b95f99518600f30a12fcaaa75362d000",
-  "d": "2026-12-12"
+  "h": "1fb3ecce16a55950a66ec9bc6f23f4abd417dd6e",
+  "d": "2026-12-13"
  },
  "/prompt-builder": {
   "h": "f389d211b8aeaa7d171f14936e5bc1241ac53077",
@@ -80,8 +80,8 @@
   "d": "2026-12-07"
  },
  "/terms": {
-  "h": "ae559322ef32a7fed291a0bbeaa3480556f22410",
-  "d": "2026-12-12"
+  "h": "f0c716ba1d4ed586ce1f698ac943bd478532c070",
+  "d": "2026-12-13"
  },
  "/text-cleaner": {
   "h": "076b3e48a605215301bdf0f8577bc2e04493db6a",
@@ -292,8 +292,8 @@
   "d": "2026-12-12"
  },
  "/blog/claude-pro-price-india": {
-  "h": "c646bb3baae7749fd6b124ece4800fe7537e16a5",
-  "d": "2026-12-07"
+  "h": "d04e6be9c5c46f9e417a0968d5340ea883d5e6d3",
+  "d": "2026-12-13"
  },
  "/blog/how-many-tokens-is-my-text": {
   "h": "1b105fed5243f64276683195459fd7812ec3246d",
