@@ -44,20 +44,20 @@
   "d": "2026-12-12"
  },
  "/model-prices": {
-  "h": "a833563cf8e13e4faecc2fd54cf9a2a4584471b0",
-  "d": "2026-12-14"
+  "h": "1366054bfc19b83f1d9c4f748d87fbe6894d6042",
+  "d": "2026-12-15"
  },
  "/pdf-to-text": {
   "h": "307b886e2dd4d0a3844ca6f6c0d1945cfdc3e84c",
   "d": "2026-12-07"
  },
  "/price-changes": {
-  "h": "ee028736bd59977908bb62c7e442fa6445fa9f24",
-  "d": "2026-12-14"
+  "h": "1cca59396c856ac9a46f88404fc361c3a07ebcb9",
+  "d": "2026-12-15"
  },
  "/privacy": {
-  "h": "8848c3f2ec84103267cc4576d68daee0588d73cf",
-  "d": "2026-12-14"
+  "h": "a73533ced1c8c427e9352bfffe6a0e17ec9403cb",
+  "d": "2026-12-15"
  },
  "/prompt-builder": {
   "h": "f389d211b8aeaa7d171f14936e5bc1241ac53077",
@@ -80,8 +80,8 @@
   "d": "2026-12-07"
  },
  "/terms": {
-  "h": "f22fb258bd547371b9245d5c4b4a98b3ebf54229",
-  "d": "2026-12-14"
+  "h": "fb76a094efc1ee35ad343103b67c4bf2e2a31b37",
+  "d": "2026-12-15"
  },
  "/text-cleaner": {
   "h": "076b3e48a605215301bdf0f8577bc2e04493db6a",
@@ -316,8 +316,8 @@
   "d": "2026-12-07"
  },
  "/openai-api-pricing": {
-  "h": "a8790f3225a2dce6a0c5681aa021bbc3edfd8ced",
-  "d": "2026-12-12"
+  "h": "ce6564bf61093bc236f77323b12ff3fdfa47ca31",
+  "d": "2026-12-15"
  },
  "/claude-api-pricing": {
   "h": "a1f596791ebe92031d1e37a9875fb4929c9be825",
