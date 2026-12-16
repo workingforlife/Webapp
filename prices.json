@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "source": "LiteLLM community price list",
- "count": 201,
+ "count": 200,
  "models": [
   {"provider":"Anthropic","name":"claude-fable-5","in":10,"out":50,"ctx":1000,"cr":1},
   {"provider":"Anthropic","name":"claude-fable-5-1","in":10,"out":50,"ctx":1000,"cr":0.25},
@@ -45,7 +45,6 @@
   {"provider":"Google","name":"gemini-3.6-flash","in":0.75,"out":3.75,"ctx":1049,"cr":0.075},
   {"provider":"Google","name":"gemini-3.7-flash","in":0.75,"out":3.75,"ctx":1049,"cr":0.075},
   {"provider":"Google","name":"gemini-3.8-flash","in":0.75,"out":3.75,"ctx":1049,"cr":0.075},
-  {"provider":"Google","name":"gemini-4-argon","in":4,"out":20,"ctx":1049,"cr":0.2},
   {"provider":"Google","name":"gemini-4-carbon","in":4,"out":20,"ctx":1049,"cr":0.2},
   {"provider":"Google","name":"gemini-4-hydrogen","in":1.5,"out":7.5,"ctx":1049,"cr":0.075},
   {"provider":"Google","name":"gemini-4-neon","in":3,"out":15,"ctx":1049,"cr":0.15},
@@ -262,6 +261,7 @@
   {"d":"2026-12-12","p":"OpenAI","n":["o3-pro"],"t":"removed","in":20,"out":80,"ctx":200},
   {"d":"2026-12-15","p":"OpenAI","n":["gpt-6-luna-healthcare"],"t":"added","in":0.1,"out":0.5,"cr":0.01,"ctx":922},
   {"d":"2026-12-15","p":"OpenAI","n":["gpt-6.1-terra-healthcare"],"t":"added","in":1,"out":5,"cr":0.05,"ctx":922},
-  {"d":"2026-12-15","p":"OpenAI","n":["gpt-6.3-astra-healthcare"],"t":"added","in":8,"out":40,"cr":0.4,"ctx":922}
+  {"d":"2026-12-15","p":"OpenAI","n":["gpt-6.3-astra-healthcare"],"t":"added","in":8,"out":40,"cr":0.4,"ctx":922},
+  {"d":"2026-12-16","p":"Google","n":["gemini-4-argon"],"t":"removed","in":4,"out":20,"cr":0.2,"ctx":1049}
  ]
 }
