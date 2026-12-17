@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "source": "LiteLLM community price list",
- "count": 200,
+ "count": 198,
  "models": [
   {"provider":"Anthropic","name":"claude-fable-5","in":10,"out":50,"ctx":1000,"cr":1},
   {"provider":"Anthropic","name":"claude-fable-5-1","in":10,"out":50,"ctx":1000,"cr":0.25},
@@ -108,8 +108,6 @@
   {"provider":"OpenAI","name":"gpt-4o-audio-preview-2024-12-17","in":2.5,"out":10,"ctx":128},
   {"provider":"OpenAI","name":"gpt-4o-mini","in":0.15,"out":0.6,"ctx":128,"cr":0.075},
   {"provider":"OpenAI","name":"gpt-4o-mini-audio-preview-2024-12-17","in":0.15,"out":0.6,"ctx":128},
-  {"provider":"OpenAI","name":"gpt-4o-mini-search-preview","in":0.15,"out":0.6,"ctx":128,"cr":0.075},
-  {"provider":"OpenAI","name":"gpt-4o-search-preview","in":2.5,"out":10,"ctx":128,"cr":1.25},
   {"provider":"OpenAI","name":"gpt-5-search-api","in":1.25,"out":10,"ctx":272,"cr":0.125},
   {"provider":"OpenAI","name":"gpt-5.1","in":1.25,"out":10,"ctx":272,"cr":0.125},
   {"provider":"OpenAI","name":"gpt-5.2","in":1.75,"out":14,"ctx":272,"cr":0.175},
@@ -262,6 +260,8 @@
   {"d":"2026-12-15","p":"OpenAI","n":["gpt-6-luna-healthcare"],"t":"added","in":0.1,"out":0.5,"cr":0.01,"ctx":922},
   {"d":"2026-12-15","p":"OpenAI","n":["gpt-6.1-terra-healthcare"],"t":"added","in":1,"out":5,"cr":0.05,"ctx":922},
   {"d":"2026-12-15","p":"OpenAI","n":["gpt-6.3-astra-healthcare"],"t":"added","in":8,"out":40,"cr":0.4,"ctx":922},
-  {"d":"2026-12-16","p":"Google","n":["gemini-4-argon"],"t":"removed","in":4,"out":20,"cr":0.2,"ctx":1049}
+  {"d":"2026-12-16","p":"Google","n":["gemini-4-argon"],"t":"removed","in":4,"out":20,"cr":0.2,"ctx":1049},
+  {"d":"2026-12-17","p":"OpenAI","n":["gpt-4o-mini-search-preview"],"t":"removed","in":0.15,"out":0.6,"cr":0.075,"ctx":128},
+  {"d":"2026-12-17","p":"OpenAI","n":["gpt-4o-search-preview"],"t":"removed","in":2.5,"out":10,"cr":1.25,"ctx":128}
  ]
 }
