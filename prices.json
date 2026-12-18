@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "source": "LiteLLM community price list",
- "count": 198,
+ "count": 202,
  "models": [
   {"provider":"Anthropic","name":"claude-fable-5","in":10,"out":50,"ctx":1000,"cr":1},
   {"provider":"Anthropic","name":"claude-fable-5-1","in":10,"out":50,"ctx":1000,"cr":0.25},
@@ -72,6 +72,10 @@
   {"provider":"Mistral","name":"ministral-3b-latest","in":0.1,"out":0.1,"ctx":262,"cr":0.01},
   {"provider":"Mistral","name":"ministral-8b-2512","in":0.15,"out":0.15,"ctx":262,"cr":0.015},
   {"provider":"Mistral","name":"ministral-8b-latest","in":0.15,"out":0.15,"ctx":262,"cr":0.015},
+  {"provider":"Mistral","name":"mistral-5-0-flash","in":0.21,"out":0.6,"ctx":1049,"cr":0.025},
+  {"provider":"Mistral","name":"mistral-5-0-nano","in":0.105,"out":0.3,"ctx":1049,"cr":0.0125},
+  {"provider":"Mistral","name":"mistral-5-flash","in":0.21,"out":0.6,"ctx":1049,"cr":0.025},
+  {"provider":"Mistral","name":"mistral-5-nano","in":0.105,"out":0.3,"ctx":1049,"cr":0.0125},
   {"provider":"Mistral","name":"mistral-code-agent-latest","in":0.4,"out":2,"ctx":256,"cr":0.04},
   {"provider":"Mistral","name":"mistral-code-fim-latest","in":0.3,"out":0.9,"ctx":128,"cr":0.03},
   {"provider":"Mistral","name":"mistral-code-latest","in":0.3,"out":0.9,"ctx":128,"cr":0.03},
@@ -262,6 +266,8 @@
   {"d":"2026-12-15","p":"OpenAI","n":["gpt-6.3-astra-healthcare"],"t":"added","in":8,"out":40,"cr":0.4,"ctx":922},
   {"d":"2026-12-16","p":"Google","n":["gemini-4-argon"],"t":"removed","in":4,"out":20,"cr":0.2,"ctx":1049},
   {"d":"2026-12-17","p":"OpenAI","n":["gpt-4o-mini-search-preview"],"t":"removed","in":0.15,"out":0.6,"cr":0.075,"ctx":128},
-  {"d":"2026-12-17","p":"OpenAI","n":["gpt-4o-search-preview"],"t":"removed","in":2.5,"out":10,"cr":1.25,"ctx":128}
+  {"d":"2026-12-17","p":"OpenAI","n":["gpt-4o-search-preview"],"t":"removed","in":2.5,"out":10,"cr":1.25,"ctx":128},
+  {"d":"2026-12-18","p":"Mistral","n":["mistral-5-0-flash","mistral-5-flash"],"t":"added","in":0.21,"out":0.6,"cr":0.025,"ctx":1049},
+  {"d":"2026-12-18","p":"Mistral","n":["mistral-5-0-nano","mistral-5-nano"],"t":"added","in":0.105,"out":0.3,"cr":0.0125,"ctx":1049}
  ]
 }
