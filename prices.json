@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "source": "LiteLLM community price list",
- "count": 202,
+ "count": 204,
  "models": [
   {"provider":"Anthropic","name":"claude-fable-5","in":10,"out":50,"ctx":1000,"cr":1},
   {"provider":"Anthropic","name":"claude-fable-5-1","in":10,"out":50,"ctx":1000,"cr":0.25},
@@ -46,6 +46,7 @@
   {"provider":"Google","name":"gemini-3.7-flash","in":0.75,"out":3.75,"ctx":1049,"cr":0.075},
   {"provider":"Google","name":"gemini-3.8-flash","in":0.75,"out":3.75,"ctx":1049,"cr":0.075},
   {"provider":"Google","name":"gemini-4-carbon","in":4,"out":20,"ctx":1049,"cr":0.2},
+  {"provider":"Google","name":"gemini-4-helium-eap","in":1.5,"out":7.5,"ctx":1049,"cr":0.075},
   {"provider":"Google","name":"gemini-4-hydrogen","in":1.5,"out":7.5,"ctx":1049,"cr":0.075},
   {"provider":"Google","name":"gemini-4-neon","in":3,"out":15,"ctx":1049,"cr":0.15},
   {"provider":"Google","name":"gemini-exp-1206","in":0.3,"out":2.5,"ctx":1049,"cr":0.03},
@@ -53,6 +54,7 @@
   {"provider":"Google","name":"gemini-flash-lite-latest","in":0.3,"out":2.5,"ctx":1049,"cr":0.03},
   {"provider":"Google","name":"gemini-gemma-2-27b-it","in":0.35,"out":1.05,"ctx":8},
   {"provider":"Google","name":"gemini-gemma-2-9b-it","in":0.35,"out":1.05,"ctx":8},
+  {"provider":"Google","name":"gemini-helium","in":1.5,"out":7.5,"ctx":1049,"cr":0.075},
   {"provider":"Google","name":"gemini-omni-1.2-flash","in":1.5,"out":9,"ctx":131},
   {"provider":"Google","name":"gemini-pro-latest","in":2,"out":12,"ctx":1049,"cr":0.2},
   {"provider":"Google","name":"gemini-robotics-er-2-preview","in":1,"out":5,"ctx":131,"cr":0.1},
@@ -268,6 +270,7 @@
   {"d":"2026-12-17","p":"OpenAI","n":["gpt-4o-mini-search-preview"],"t":"removed","in":0.15,"out":0.6,"cr":0.075,"ctx":128},
   {"d":"2026-12-17","p":"OpenAI","n":["gpt-4o-search-preview"],"t":"removed","in":2.5,"out":10,"cr":1.25,"ctx":128},
   {"d":"2026-12-18","p":"Mistral","n":["mistral-5-0-flash","mistral-5-flash"],"t":"added","in":0.21,"out":0.6,"cr":0.025,"ctx":1049},
-  {"d":"2026-12-18","p":"Mistral","n":["mistral-5-0-nano","mistral-5-nano"],"t":"added","in":0.105,"out":0.3,"cr":0.0125,"ctx":1049}
+  {"d":"2026-12-18","p":"Mistral","n":["mistral-5-0-nano","mistral-5-nano"],"t":"added","in":0.105,"out":0.3,"cr":0.0125,"ctx":1049},
+  {"d":"2026-12-19","p":"Google","n":["gemini-4-helium-eap","gemini-helium"],"t":"added","in":1.5,"out":7.5,"cr":0.075,"ctx":1049}
  ]
 }

@@ -44,20 +44,20 @@
   "d": "2026-12-12"
  },
  "/model-prices": {
-  "h": "38e468f8583dc70e92530ea0ac4eed59ab0f3f1c",
-  "d": "2026-12-18"
+  "h": "64e86104e07d4e5ebf54d10ed42f99fe10e2306c",
+  "d": "2026-12-19"
  },
  "/pdf-to-text": {
   "h": "307b886e2dd4d0a3844ca6f6c0d1945cfdc3e84c",
   "d": "2026-12-07"
  },
  "/price-changes": {
-  "h": "43c0378578d583e4bbc103cff0e47128b646b67e",
-  "d": "2026-12-18"
+  "h": "7a43f89886dae458420f540633d51e81c9c45e00",
+  "d": "2026-12-19"
  },
  "/privacy": {
-  "h": "6b6022faf808224993e6022fef01ca501fa62b04",
-  "d": "2026-12-18"
+  "h": "70fd686d6e34e1ca4e8438b475a55602be8522c6",
+  "d": "2026-12-19"
  },
  "/prompt-builder": {
   "h": "f389d211b8aeaa7d171f14936e5bc1241ac53077",
@@ -80,8 +80,8 @@
   "d": "2026-12-07"
  },
  "/terms": {
-  "h": "a50416f98400fe5c0b4d81008b7bad99d992f1a5",
-  "d": "2026-12-18"
+  "h": "dbbb434001e79a04d62a12ab274329694135c04c",
+  "d": "2026-12-19"
  },
  "/text-cleaner": {
   "h": "076b3e48a605215301bdf0f8577bc2e04493db6a",
@@ -216,8 +216,8 @@
   "d": "2026-12-07"
  },
  "/blog/gemini-price-in-india": {
-  "h": "43bb1443603fb61905194d193103fdbe808d1a62",
-  "d": "2026-12-16"
+  "h": "cb5d2f3426d21aa026f830d8cadc8ae5c72b07d8",
+  "d": "2026-12-19"
  },
  "/blog/claude-projects-one-chat-threads-explained": {
   "h": "1402cc474f10d842221df40b43c08f67205e9d45",
@@ -284,8 +284,8 @@
   "d": "2026-12-12"
  },
  "/blog/nvidia-ceo-exit-ai-api-prices": {
-  "h": "c22239fdbdd3aa01f2555c96aea862e79c11d9fb",
-  "d": "2026-12-16"
+  "h": "12565ee36a8f7dc98ce64a5608987864889f40c4",
+  "d": "2026-12-19"
  },
  "/blog/microsoft-outage-llm-app-fallback": {
   "h": "551a4143bb12557b45fb0112701f7eca547b52a2",
@@ -324,8 +324,8 @@
   "d": "2026-12-07"
  },
  "/gemini-api-pricing": {
-  "h": "e996ed6652d4bc5dcf41ecb1355dd5bcb896ae65",
-  "d": "2026-12-16"
+  "h": "8e9e0b9b895a7eccc12b6225dcf60bbefb3d28b8",
+  "d": "2026-12-19"
  },
  "/mistral-api-pricing": {
   "h": "4afb9101158289ce8a14a8530fa9a63d7edc1a8d",
